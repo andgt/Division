@@ -1569,6 +1569,9 @@ a {
   border: 0;
   cursor: pointer;
 }
+.modal__btn-close--cookie {
+  top: 10px;
+}
 .modal__btn-close::before {
   content: "";
   position: absolute;
@@ -1992,6 +1995,9 @@ a {
 .law-info__link:hover {
   color: #022867;
 }
+.law-info__link--underline {
+  text-decoration: underline;
+}
 .swiper-gallery .swiper-button-next,
 .swiper-gallery .swiper-button-prev {
   width: 40px;
@@ -2030,6 +2036,41 @@ a {
 }
 .swiper-gallery .swiper-button-next::before {
   transform: scale(-1, 1);
+}
+.cookies {
+  position: fixed;
+  left: 50%;
+  bottom: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 20px;
+  width: 95%;
+  max-width: 600px;
+  height: auto;
+  margin: 0 auto;
+  padding: 10px 20px;
+  border: 1px solid #808080;
+  border-radius: 10px;
+  background: #ffffff;
+  z-index: 1000;
+  transform: translateX(-50%);
+}
+.cookies__text {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  color: #000000;
+}
+.cookies__button {
+  max-width: 250px;
+  margin: 0 auto;
+  cursor: pointer;
+}
+.cookies__close {
+  display: none;
 }
 
 /*# sourceMappingURL=style.css.map */

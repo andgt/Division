@@ -8,3 +8,4 @@ import mainMenu from "./mainMenu.js";
 import buttonUp from "./buttonUp.js";
 import subtitleColor from "./subtitleColor.js";
 import mainOverlay from "./overlay.js";
+import cookies from "./cookies.js";
