@@ -44,3 +44,32 @@
 .swiper-gallery .swiper-button-next::before {
   transform: scale(-1, 1);
 }
+
+.swiper-promo .swiper-button-next,
+.swiper-promo .swiper-button-prev {
+  width: 40px;
+  height: 40px;
+  background-color: @white;
+  border-radius: 20%;
+  transition: 0.5s ease;
+
+  &::before,
+  &::after {
+    font-size: 28px;
+  }
+
+  &:hover {
+    color: @white;
+    background-color: @grey5;
+  }
+
+  @media (min-width: @desktop-width) {
+    width: 60px;
+    height: 60px;
+
+    &::before,
+    &::after {
+      font-size: 44px;
+    }
+  }
+}

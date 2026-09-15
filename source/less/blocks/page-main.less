@@ -2,6 +2,14 @@
   min-width: 0;
 }
 
+.page-main__promo {
+  margin-bottom: 40px;
+
+  @media (min-width: @desktop-width) {
+    margin-bottom: 80px;
+  }
+}
+
 .page-main__section {
   margin-bottom: 40px;
   background-color: @white-grey;
@@ -112,10 +120,10 @@
 
 .page-main__wrapper--football {
   @media (min-width: @tablet-width) {
-    background-image: url("../img/tablet-images/football-desktop-min.jpg");
+    background-image: url("../img/tablet-images/front-img.jpg");
 
     @media (min-resolution: 2dppx) {
-      background-image: url("../img/tablet-images/football-desktop@2x-min.jpg");
+      background-image: url("../img/tablet-images/front-img@2x-min.jpg");
     }
   }
 }

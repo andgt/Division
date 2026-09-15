@@ -41,3 +41,30 @@ let gallerySlider = function () {
 };
 
 gallerySlider();
+
+let swiperPromo = function () {
+  const swiperGallery = new Swiper(".swiper-promo", {
+    speed: 2000,
+    slidesPerView: "auto",
+    effect: "slide",
+    loop: true,
+    spaceBetween: 5,
+    centeredSlides: true,
+    autoplay: {
+      delay: 3000,
+      disableOnInteraction: false,
+    },
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+    breakpoints: {
+      768: {
+        slidesPerView: 1,
+        spaceBetween: 0,
+      }
+    },
+  });
+};
+
+swiperPromo();
