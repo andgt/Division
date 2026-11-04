@@ -380,16 +380,6 @@ a {
   line-height: 13px;
   color: #484848;
 }
-@media (min-width: 768px) {
-  .page-header__info-text {
-    display: none;
-  }
-}
-@media (min-width: 1440px) {
-  .page-header__info-text {
-    display: flex;
-  }
-}
 .page-header__info-back-call {
   align-self: center;
   max-width: 280px;
