@@ -532,6 +532,9 @@ a {
     padding: 80px 55px 80px 50px;
   }
 }
+.page-main__promo-action {
+  padding: 20px 20px 60px 20px;
+}
 .page-main__wrapper {
   display: grid;
   overflow: hidden;
@@ -698,6 +701,14 @@ a {
     font-size: 36px;
     line-height: 45px;
     text-align: left;
+  }
+}
+.page-main__subtitle--action {
+  text-align: center;
+}
+@media (min-width: 768px) {
+  .page-main__subtitle--action {
+    margin-bottom: 40px;
   }
 }
 .page-main__subtitle--show {
@@ -946,6 +957,27 @@ a {
     margin-bottom: 15px;
   }
 }
+.page-main__description--action {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  font-size: 16px;
+  line-height: 22px;
+  text-align: center;
+}
+@media (min-width: 768px) {
+  .page-main__description--action {
+    margin-bottom: 40px;
+    font-size: 20px;
+    line-height: 26px;
+  }
+}
+@media (min-width: 1440px) {
+  .page-main__description--action {
+    font-size: 22px;
+    line-height: 28px;
+  }
+}
 .page-main__description-list {
   display: flex;
   flex-wrap: wrap;
@@ -1060,6 +1092,29 @@ a {
     grid-row-end: 2;
     margin: auto 0 100px 50px;
   }
+}
+.page-main__button-promo--football {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 320px;
+  margin: 0 auto;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+  transition: all 0.3s ease;
+  color: #ffffff;
+  border: 0;
+}
+@media (min-width: 768px) {
+  .page-main__button-promo--football {
+    min-height: 50px;
+    font-size: 16px;
+  }
+}
+.page-main__button-promo--football:hover {
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  outline: none;
 }
 .page-footer {
   margin: 0;
