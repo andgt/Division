@@ -57,11 +57,11 @@
   grid-template-columns: 1fr;
 
   @media (min-width: @tablet-width) {
-    padding: 50px 8px 80px 8px;
+    padding: 50px 8px 40px 8px;
   }
 
   @media (min-width: @desktop-width) {
-    padding: 50px 31px 80px 31px;
+    padding: 50px 31px 40px 31px;
   }
 }
 
@@ -100,6 +100,23 @@
 
   @media (min-width: @desktop-width) {
     padding: 80px 55px 80px 50px;
+  }
+}
+
+.page-main__promo-action {
+  padding: 40px 20px 60px 20px;
+  background-image: url("../img/mobile-images/promo-banner-mobile-bg.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  @media (min-width: @tablet-width) {
+    padding: 80px 20px 80px 20px;
+    background-image: url("../img/tablet-images/promo-banner-tablet-bg.jpg");
+  }
+
+  @media (min-width: @middle-width) {
+    padding: 80px 20px 80px 20px;
+    background-image: url("../img/desktop-images/promo-banner-desktop-bg.jpg");
   }
 }
 
@@ -267,6 +284,16 @@
     font-size: 36px;
     line-height: 45px;
     text-align: left;
+  }
+}
+
+.page-main__subtitle--action {
+  color: @blue-deep;
+  text-align: center;
+  text-transform: uppercase;
+
+  @media (min-width: @tablet-width) {
+    margin-bottom: 40px;
   }
 }
 
@@ -498,6 +525,28 @@
   }
 }
 
+.page-main__description--action {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 40px;
+  font-size: 16px;
+  line-height: 22px;
+  color: @blue-deep;
+  text-align: center;
+
+  @media (min-width: @tablet-width) {
+    margin-bottom: 60px;
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  @media (min-width: @desktop-width) {
+    margin-bottom: 80px;
+    font-size: 22px;
+    line-height: 28px;
+  }
+}
+
 .page-main__description-list {
   display: flex;
   flex-wrap: wrap;
@@ -606,5 +655,68 @@
     grid-row-start: 1;
     grid-row-end: 2;
     margin: auto 0 100px 50px;
+  }
+}
+
+.page-main__button-promo--football {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 320px;
+  min-height: 42px;
+  margin: 0 auto;
+  text-transform: uppercase;
+  border-radius: 8px;
+  color: @white;
+  border: 0;
+  z-index: 2;
+  outline: none;
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    border-radius: 10px;
+    transition: all 0.7s ease;
+  }
+
+  &::before {
+    inset: 5% 10% 5% 5%;
+    display: flex;
+    width: 95%;
+    background-color: @white;
+    z-index: -2;
+    transform: rotate(2.8deg) skew(10deg);
+  }
+
+  &::after {
+    inset: 0;
+    background: linear-gradient(87.32deg, #942830 1.99%, #4F080D 92.45%), #942830;
+    background-position: 0 0;
+    z-index: -1;
+    transform: rotate(-1deg) skew(10deg);
+    box-shadow: inset 1.31854px 1.75806px 1.75806px #C55B63;
+  }
+
+  &:hover {
+    background-color: transparent;
+    outline: none;
+
+    &::before {
+      transform: rotate(0);
+    }
+
+    &::after {
+      transform: rotate(0);
+      background-size: 200% 200%;
+      background-position: 50% 0;
+    }
+  }
+
+  @media (min-width: @tablet-width) {
+    max-width: 360px;
+    min-height: 64px;
+    font-size: 20px;
   }
 }
