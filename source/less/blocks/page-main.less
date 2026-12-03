@@ -106,17 +106,58 @@
 .page-main__promo-action {
   padding: 40px 20px 60px 20px;
   background-image: url("../img/mobile-images/promo-banner-mobile-bg.jpg");
+  background-image: image-set(
+    url("../img/mobile-images/promo-banner-mobile-bg.jpg") 1x,
+    url("../img/mobile-images/promo-banner-mobile-bg@2x.jpg") 2x,
+  );
   background-repeat: no-repeat;
   background-size: cover;
 
   @media (min-width: @tablet-width) {
     padding: 80px 20px 80px 20px;
     background-image: url("../img/tablet-images/promo-banner-tablet-bg.jpg");
+    background-image: image-set(
+      url("../img/tablet-images/promo-banner-tablet-bg.jpg") 1x,
+      url("../img/tablet-images/promo-banner-tablet-bg@2x.jpg") 2x,
+    );
   }
 
   @media (min-width: @middle-width) {
-    padding: 80px 20px 80px 20px;
     background-image: url("../img/desktop-images/promo-banner-desktop-bg.jpg");
+    padding: 120px 20px 120px 20px;
+    background-image: image-set(
+      url("../img/desktop-images/promo-banner-desktop-bg.jpg") 1x,
+      url("../img/desktop-images/promo-banner-desktop-bg@2x.jpg") 2x,
+    );
+  }
+}
+
+.page-main__promo-action--calc {
+  background-image: url("../img/mobile-images/promo-banner-2-mobile-bg.jpg");
+  background-image: image-set(
+    url("../img/mobile-images/promo-banner-2-mobile-bg.jpg") 1x,
+    url("../img/mobile-images/promo-banner-2-mobile-bg@2x.jpg") 2x,
+  );
+
+  @media (min-width: @tablet-width) {
+    background-position: 45%;
+    background-image: url("../img/tablet-images/promo-banner-2-tablet-bg.jpg");
+    background-image: image-set(
+      url("../img/tablet-images/promo-banner-2-tablet-bg.jpg") 1x,
+      url("../img/tablet-images/promo-banner-2-tablet-bg@2x.jpg") 2x,
+    );
+  }
+
+  @media (min-width: @middle-width) {
+    background-image: url("../img/desktop-images/promo-banner-2-desktop-bg.jpg");
+    background-image: image-set(
+      url("../img/desktop-images/promo-banner-2-desktop-bg.jpg") 1x,
+      url("../img/desktop-images/promo-banner-2-desktop-bg@2x.jpg") 2x,
+    );
+  }
+
+  @media (min-width: @middle-width) {
+    background-position: center;
   }
 }
 
@@ -293,7 +334,25 @@
   text-transform: uppercase;
 
   @media (min-width: @tablet-width) {
+    margin-bottom: 30px;
+    font-size: 33px;
+  }
+
+  @media (min-width: @desktop-width) {
     margin-bottom: 40px;
+    font-size: 36px;
+  }
+}
+
+.page-main__subtitle--action-calc {
+  @media (min-width: @tablet-width) {
+    max-width: 390px;
+    margin: 0 auto 30px auto;
+  }
+
+  @media (min-width: @middle-width) {
+    max-width: 100%;
+    margin: 0 auto 30px auto;
   }
 }
 
@@ -445,7 +504,7 @@
     background-image: url("../img/mobile-images/card-@{n}-min.jpg");
 
     @media (min-width: @desktop-width) {
-      background: linear-gradient(0deg, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.2)), url("../img/mobile-images/card-@{n}-min.jpg");
+      background: linear-gradient(0deg, @black-opacity2, @black-opacity1), url("../img/mobile-images/card-@{n}-min.jpg");
     }
   }
   .page-main__advantages-item-generate(@n - 1);
@@ -542,8 +601,8 @@
 
   @media (min-width: @desktop-width) {
     margin-bottom: 80px;
-    font-size: 22px;
-    line-height: 28px;
+    font-size: 28px;
+    line-height: 48px;
   }
 }
 
@@ -672,6 +731,7 @@
   border: 0;
   z-index: 2;
   outline: none;
+  background-color: transparent;
 
   &::before,
   &::after {
@@ -682,9 +742,9 @@
   }
 
   &::before {
-    inset: 5% 10% 5% 5%;
+    inset: 5% 0% 5% 0%;
     display: flex;
-    width: 95%;
+    width: 100%;
     background-color: @white;
     z-index: -2;
     transform: rotate(2.8deg) skew(10deg);
@@ -692,11 +752,11 @@
 
   &::after {
     inset: 0;
-    background: linear-gradient(87.32deg, #942830 1.99%, #4F080D 92.45%), #942830;
+    background: linear-gradient(87.32deg, @red2 1.99%, @red3 92.45%), @red2;
     background-position: 0 0;
     z-index: -1;
     transform: rotate(-1deg) skew(10deg);
-    box-shadow: inset 1.31854px 1.75806px 1.75806px #C55B63;
+    box-shadow: inset 1.31854px 1.75806px 1.75806px @red4;
   }
 
   &:hover {
@@ -718,5 +778,11 @@
     max-width: 360px;
     min-height: 64px;
     font-size: 20px;
+  }
+
+  @media (min-width: @desktop-width) {
+    max-width: 460px;
+    min-height: 74px;
+    font-size: 24px;
   }
 }

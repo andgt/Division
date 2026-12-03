@@ -535,6 +535,8 @@ a {
 .page-main__promo-action {
   padding: 40px 20px 60px 20px;
   background-image: url("../img/mobile-images/promo-banner-mobile-bg.jpg");
+  background-image: -webkit-image-set(url("../img/mobile-images/promo-banner-mobile-bg.jpg") 1x, url("../img/mobile-images/promo-banner-mobile-bg@2x.jpg") 2x);
+  background-image: image-set(url("../img/mobile-images/promo-banner-mobile-bg.jpg") 1x, url("../img/mobile-images/promo-banner-mobile-bg@2x.jpg") 2x);
   background-repeat: no-repeat;
   background-size: cover;
 }
@@ -542,12 +544,41 @@ a {
   .page-main__promo-action {
     padding: 80px 20px 80px 20px;
     background-image: url("../img/tablet-images/promo-banner-tablet-bg.jpg");
+    background-image: -webkit-image-set(url("../img/tablet-images/promo-banner-tablet-bg.jpg") 1x, url("../img/tablet-images/promo-banner-tablet-bg@2x.jpg") 2x);
+    background-image: image-set(url("../img/tablet-images/promo-banner-tablet-bg.jpg") 1x, url("../img/tablet-images/promo-banner-tablet-bg@2x.jpg") 2x);
   }
 }
 @media (min-width: 1100px) {
   .page-main__promo-action {
-    padding: 80px 20px 80px 20px;
     background-image: url("../img/desktop-images/promo-banner-desktop-bg.jpg");
+    padding: 120px 20px 120px 20px;
+    background-image: -webkit-image-set(url("../img/desktop-images/promo-banner-desktop-bg.jpg") 1x, url("../img/desktop-images/promo-banner-desktop-bg@2x.jpg") 2x);
+    background-image: image-set(url("../img/desktop-images/promo-banner-desktop-bg.jpg") 1x, url("../img/desktop-images/promo-banner-desktop-bg@2x.jpg") 2x);
+  }
+}
+.page-main__promo-action--calc {
+  background-image: url("../img/mobile-images/promo-banner-2-mobile-bg.jpg");
+  background-image: -webkit-image-set(url("../img/mobile-images/promo-banner-2-mobile-bg.jpg") 1x, url("../img/mobile-images/promo-banner-2-mobile-bg@2x.jpg") 2x);
+  background-image: image-set(url("../img/mobile-images/promo-banner-2-mobile-bg.jpg") 1x, url("../img/mobile-images/promo-banner-2-mobile-bg@2x.jpg") 2x);
+}
+@media (min-width: 768px) {
+  .page-main__promo-action--calc {
+    background-position: 45%;
+    background-image: url("../img/tablet-images/promo-banner-2-tablet-bg.jpg");
+    background-image: -webkit-image-set(url("../img/tablet-images/promo-banner-2-tablet-bg.jpg") 1x, url("../img/tablet-images/promo-banner-2-tablet-bg@2x.jpg") 2x);
+    background-image: image-set(url("../img/tablet-images/promo-banner-2-tablet-bg.jpg") 1x, url("../img/tablet-images/promo-banner-2-tablet-bg@2x.jpg") 2x);
+  }
+}
+@media (min-width: 1100px) {
+  .page-main__promo-action--calc {
+    background-image: url("../img/desktop-images/promo-banner-2-desktop-bg.jpg");
+    background-image: -webkit-image-set(url("../img/desktop-images/promo-banner-2-desktop-bg.jpg") 1x, url("../img/desktop-images/promo-banner-2-desktop-bg@2x.jpg") 2x);
+    background-image: image-set(url("../img/desktop-images/promo-banner-2-desktop-bg.jpg") 1x, url("../img/desktop-images/promo-banner-2-desktop-bg@2x.jpg") 2x);
+  }
+}
+@media (min-width: 1100px) {
+  .page-main__promo-action--calc {
+    background-position: center;
   }
 }
 .page-main__wrapper {
@@ -725,7 +756,26 @@ a {
 }
 @media (min-width: 768px) {
   .page-main__subtitle--action {
+    margin-bottom: 30px;
+    font-size: 33px;
+  }
+}
+@media (min-width: 1440px) {
+  .page-main__subtitle--action {
     margin-bottom: 40px;
+    font-size: 36px;
+  }
+}
+@media (min-width: 768px) {
+  .page-main__subtitle--action-calc {
+    max-width: 390px;
+    margin: 0 auto 30px auto;
+  }
+}
+@media (min-width: 1100px) {
+  .page-main__subtitle--action-calc {
+    max-width: 100%;
+    margin: 0 auto 30px auto;
   }
 }
 .page-main__subtitle--show {
@@ -993,8 +1043,8 @@ a {
 @media (min-width: 1440px) {
   .page-main__description--action {
     margin-bottom: 80px;
-    font-size: 22px;
-    line-height: 28px;
+    font-size: 28px;
+    line-height: 48px;
   }
 }
 .page-main__description-list {
@@ -1126,6 +1176,7 @@ a {
   border: 0;
   z-index: 2;
   outline: none;
+  background-color: transparent;
 }
 .page-main__button-promo--football::before,
 .page-main__button-promo--football::after {
@@ -1135,20 +1186,20 @@ a {
   transition: all 0.7s ease;
 }
 .page-main__button-promo--football::before {
-  inset: 5% 10% 5% 5%;
+  inset: 5% 0% 5% 0%;
   display: flex;
-  width: 95%;
+  width: 100%;
   background-color: #ffffff;
   z-index: -2;
   transform: rotate(2.8deg) skew(10deg);
 }
 .page-main__button-promo--football::after {
   inset: 0;
-  background: linear-gradient(87.32deg, #942830 1.99%, #4F080D 92.45%), #942830;
+  background: linear-gradient(87.32deg, #942830 1.99%, #4f080d 92.45%), #942830;
   background-position: 0 0;
   z-index: -1;
   transform: rotate(-1deg) skew(10deg);
-  box-shadow: inset 1.31854px 1.75806px 1.75806px #C55B63;
+  box-shadow: inset 1.31854px 1.75806px 1.75806px #c55b63;
 }
 .page-main__button-promo--football:hover {
   background-color: transparent;
@@ -1167,6 +1218,13 @@ a {
     max-width: 360px;
     min-height: 64px;
     font-size: 20px;
+  }
+}
+@media (min-width: 1440px) {
+  .page-main__button-promo--football {
+    max-width: 460px;
+    min-height: 74px;
+    font-size: 24px;
   }
 }
 .page-footer {
@@ -2439,6 +2497,11 @@ a {
     right: 15px;
   }
 }
+@media (min-width: 1440px) {
+  .benefits {
+    max-width: 700px;
+  }
+}
 .benefits__item {
   position: relative;
   text-transform: capitalize;
@@ -2446,6 +2509,11 @@ a {
 @media (min-width: 768px) {
   .benefits__item {
     font-size: 22px;
+  }
+}
+@media (min-width: 1440px) {
+  .benefits__item {
+    font-size: 26px;
   }
 }
 .benefits__item:last-child {
@@ -2457,20 +2525,28 @@ a {
     width: auto;
   }
 }
-.benefits__item:not(:first-child):not(:last-child)::before {
-  content: "";
-  position: absolute;
-  top: 43%;
-  left: -14px;
-  width: 4px;
-  height: 4px;
-  background-color: #94282f;
-  border-radius: 50%;
+@media (max-width: 767px) {
+  .benefits__item:not(:first-child):not(:last-child)::before {
+    content: "";
+    position: absolute;
+    top: 43%;
+    left: -14px;
+    width: 4px;
+    height: 4px;
+    background-color: #94282f;
+    border-radius: 50%;
+  }
 }
 @media (min-width: 768px) {
-  .benefits__item:not(:first-child):not(:last-child)::before {
+  .benefits__item:not(:first-child)::before {
+    content: "";
+    position: absolute;
+    top: 43%;
+    left: -14px;
     width: 6px;
     height: 6px;
+    background-color: #94282f;
+    border-radius: 50%;
   }
 }
 
