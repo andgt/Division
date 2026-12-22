@@ -569,16 +569,22 @@
       <button class="modal__btn-close js-button-close" type="button">
         <span class="visually-hidden">Закрыть окно</span>
       </button>
-      <form class="modal__form" method="post" action="https://echo.htmlacademy.ru/">
+      <form class="modal__form modal__form--backcall" method="post" action="backcall.php">
         <fieldset class="modal__form-fieldset">
           <legend class="visually-hidden">Контактная информация</legend>
           <div class="modal__inner">
             <label class="modal__form-label" for="name-back-call">Ваше имя</label>
-            <input class="modal__form-input modal__form-input--username" type="text" name="username" id="name-back-call" placeholder="Александр" required>
+            <input class="modal__form-input modal__form-input--username" type="text" name="username" id="name-back-call" pattern=".*\S+.*" placeholder="Александр" required>
           </div>
           <div class="modal__inner">
             <label class="modal__form-label" for="phone-number-back-call">Номер телефона</label>
-            <input class="modal__form-input modal__form-input--phone" type="tel" name="tel" id="phone-number-back-call" placeholder="+79160568324" pattern="(\+?\d[- .]*){7,13}" required>
+            <input class="modal__form-input modal__form-input--phone" type="tel" name="tel" id="phone-number-back-call" pattern="\s*\+?([\s\(\)\-]*\d){10,15}\s*" placeholder="+79160568324" required>
+          </div>
+          <div class="modal__inner--policy">
+            <label for="policy-check">
+              <a class="modal__policy-link" href="policy.html" target="_blank" rel="noopener">Согласие на обработку персональных данных</a>
+            </label>
+            <input class="modal__input-policy" type="checkbox" name="policy" id="policy-check" required>
           </div>
           <label class="visually-hidden" for="submit-btn">Отправить данные для входа</label>
           <input class="modal__button button" type="submit" name="submit" id="submit-btn" value="Заказать обратный звонок">

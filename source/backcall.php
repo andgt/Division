@@ -13,30 +13,44 @@ require 'phpmailer/src/Exception.php';
   //Отправитель
   $mail->setFrom("info@impulse-sport.pro","Impulse sport");
   //Получатель
-  $mail->addAddress("implulsesportpro@gmail.com");
+  $mail->addAddress("impulsesportpro@gmail.com");
   //Тема письма
   $mail->Subject = "Заказ обратного звонка";
 
+  //Проверка обязательных полей
+  $required = ["username", "tel"];
+  $hasError = false;
+
+  foreach ($required as $field) {
+    $_POST[$field] = trim($_POST[$field] ?? "");
+    if ($_POST[$field] === "") {
+      $hasError = true;
+    }
+  }
+
   //Тело письма
-  
+
   $body = "<h2>Заказ обратного звонка из формы на сайте</h2>";
-  
-  if (trim(!empty($_POST["username"]))) {
+
+  if (!empty($_POST["username"])) {
     $body.="<p><strong>Имя клиента:</strong> ".$_POST["username"]."</p>";
   }
 
-  if (trim(!empty($_POST["email"]))) {
+  if (!empty($_POST["email"])) {
     $body.="<p><strong>E-mail клиента:</strong> ".$_POST["email"]."</p>";
   }
-  
-  if (trim(!empty($_POST["tel"]))) {
+
+  if (!empty($_POST["tel"])) {
     $body.="<p><strong>Номер телефона клиента:</strong> ".$_POST["tel"]."</p>";
   }
-  
+
    $mail->Body = $body;
 
   //Отправка
-  if (!$mail->send()) {
+  if ($hasError) {
+    http_response_code(422);
+    $message = "Заполните все обязательные поля";
+  } elseif (!$mail->send()) {
     $message = "Ошибка";
   } else {
     $message = "Данные отправлены";

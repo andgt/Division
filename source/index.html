@@ -418,11 +418,11 @@
             <legend class="visually-hidden">Контактная информация</legend>
             <div class="modal__inner">
               <label class="modal__form-label" for="name-back-call">Ваше имя</label>
-              <input class="modal__form-input modal__form-input--username" type="text" name="username" id="name-back-call" placeholder="Александр" required>
+              <input class="modal__form-input modal__form-input--username" type="text" name="username" id="name-back-call" pattern=".*\S+.*" placeholder="Александр" required>
             </div>
             <div class="modal__inner">
               <label class="modal__form-label" for="phone-number-back-call">Номер телефона</label>
-              <input class="modal__form-input modal__form-input--phone" type="tel" name="tel" id="phone-number-back-call" placeholder="+79160568324" required>
+              <input class="modal__form-input modal__form-input--phone" type="tel" name="tel" id="phone-number-back-call" pattern="\s*\+?([\s\(\)\-]*\d){10,15}\s*" placeholder="+79160568324" required>
             </div>
             <div class="modal__inner--policy">
               <label for="policy-check">
